@@ -1,0 +1,32 @@
+experiment: baseline
+
+# Data splits
+train_csv: splits/train.csv
+val_csv: splits/val.csv
+test_csv: splits/test.csv
+
+# No augmentation, no synthesized data
+augmentation: false
+synthesized: false
+
+# Model
+backbone: resnet50
+num_classes: 3
+dropout: 0.4
+image_size: 224
+
+# Optimizer (AdamW, three param groups with differential LRs)
+lr_head: 0.0001
+lr_backbone: 0.00001
+lr_layer3: 0.000001
+weight_decay: 0.0001
+
+# Training
+epochs: 40
+early_stopping_patience: 10
+batch_size: 32
+num_workers: 2
+seed: 42
+
+# Output
+output_dir: outputs/config_1_baseline

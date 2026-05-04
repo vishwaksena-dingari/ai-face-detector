@@ -1,0 +1,40 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Old run archives (not needed on GitHub)
+outputs_run*/
+
+# Private / local context files
+CLAUDE.md
+RUN_PLAYBOOK.md
+prompts.txt
+.claude/
+
+# Course spec (not project work)
+Spring 2026 MSML640 Final Project.pdf
+spring-2026-msml640-final-project.md
+
+# Proposal — keep only .docx and .pdf
+proposal/proposal.md
+proposal/proposal-2.md
+proposal/proposal_short.md
+proposal/proposal_submit.md
+proposal/proposal_final.md
+
+# Presentation prep notes
+slides/script.md
+slides/script_short.md
+
