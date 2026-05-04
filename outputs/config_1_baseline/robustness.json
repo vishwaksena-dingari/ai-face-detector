@@ -1,0 +1,7 @@
+{
+  "clean": 0.8791,
+  "gaussian_noise": 0.5385,
+  "gaussian_blur": 0.7582,
+  "jpeg_compression": 0.6264,
+  "brightness_shift": 0.8462
+}

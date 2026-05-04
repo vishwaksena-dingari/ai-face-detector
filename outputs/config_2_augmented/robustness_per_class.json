@@ -1,0 +1,27 @@
+{
+  "clean": {
+    "real": 0.8485,
+    "gan": 0.9062,
+    "diffusion": 1.0
+  },
+  "gaussian_noise": {
+    "real": 0.9091,
+    "gan": 0.5938,
+    "diffusion": 0.9615
+  },
+  "gaussian_blur": {
+    "real": 0.8485,
+    "gan": 0.6875,
+    "diffusion": 0.9615
+  },
+  "jpeg_compression": {
+    "real": 0.9394,
+    "gan": 0.7188,
+    "diffusion": 0.8846
+  },
+  "brightness_shift": {
+    "real": 0.9091,
+    "gan": 0.9062,
+    "diffusion": 1.0
+  }
+}
